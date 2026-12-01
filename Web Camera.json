@@ -1,0 +1,49 @@
+{
+  "CameraPath": "usb:5843:e515",
+  "Settings": {
+    "Brightness": {
+      "Value": 12,
+      "Mode": 2
+    },
+    "Contrast": {
+      "Value": 15,
+      "Mode": 2
+    },
+    "Saturation": {
+      "Value": 12,
+      "Mode": 2
+    },
+    "Sharpness": {
+      "Value": 100,
+      "Mode": 2
+    },
+    "Gamma": {
+      "Value": 1,
+      "Mode": 2
+    },
+    "White Balance": {
+      "Value": 3,
+      "Mode": 2
+    },
+    "Backlight Compensation": {
+      "Value": 2,
+      "Mode": 2
+    },
+    "Gain": {
+      "Value": 0,
+      "Mode": 2
+    },
+    "Anti Flicker": {
+      "Value": 1,
+      "Mode": 0
+    },
+    "Focus": {
+      "Value": 15,
+      "Mode": 2
+    },
+    "Exposure": {
+      "Value": -7,
+      "Mode": 1
+    }
+  }
+}
